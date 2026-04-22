@@ -1,0 +1,7 @@
+AllCops:
+  Exclude:
+    - 'Gemfile'
+  NewCops: enable
+
+Style/FrozenStringLiteralComment:
+  EnforcedStyle: never
