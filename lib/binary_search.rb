@@ -1,5 +1,5 @@
 require_relative 'binary_search/node'
-require_relative 'binary_search/travese'
+require_relative 'binary_search/traverse'
 # Tree class for Binary Search Tree
 class Tree
   attr_accessor :root, :array
